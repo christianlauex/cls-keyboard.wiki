@@ -81,15 +81,15 @@ ___
 
 2. Fit the model
 
-![](/assets/guide_plate_256.png)
+![](/images/guide_plate_256.png)
 
 If you are using a printer with a smaller printable area, you can fit the model by rotating it 45 degrees.
 
-![](/assets/guide_plate_235.png)
+![](/images/guide_plate_235.png)
 
 Ensure the flat side of the model is facing the build plate
 
-![](/assets/guide_plate_flip.png)
+![](/images/guide_plate_flip.png)
 
 3. Configure slicer and 3D printer
 
@@ -108,7 +108,7 @@ You may use your own configuration. This is my tried and tested configuration fo
 
 > [!TIP]
 > If you rotated the model 45 degrees, also consider changing the `Sparse Infill Direction` and `Solid Infill Direction` to 0 degrees for best print finish.
-> ![](/assets/guide_infill_direction.png)
+> ![](/images/guide_infill_direction.png)
 
 ### B. JLCPCB
 
@@ -139,11 +139,11 @@ ___
 
 2. Fit the model
 
-![](/assets/guide_case_256.png)
+![](/images/guide_case_256.png)
 
 If you are using a printer with a smaller printable area, you can fit the model by rotating it 45 degrees.
 
-![](/assets/guide_case_235.png)
+![](/images/guide_case_235.png)
 
 <!-- ### B. CNC Machining
 
@@ -226,7 +226,7 @@ Unfortunately, most regular keycap sets do not fit the CLS because of its unique
 > [!TIP]
 > Refer to [compatible keycap sets](/docs/keycaps.md) for a few options.
 
-![](/assets/cls_multilayout.png)
+![](/images/cls_multilayout.png)
 
 ___
 
