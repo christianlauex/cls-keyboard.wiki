@@ -1,15 +1,16 @@
 ### [[Home]]
 
 ### Guides
-* [[User Guide]]
-* [[Build Guide]]
-* [[Assembly Guide]]
-* [[Design Guide]]
+
+* <font size=4>[[User Guide]]</font>
+* <font size=4>[[Build Guide]]</font>
+* <font size=4>[[Assembly Guide]]</font>
+* <font size=4>[[Design Guide]]</font>
 
 ### Resources
-* [[Compatible Keycaps]]
-
-___
+* <font size=4>[[Compatible Keycaps]]</font>
+* <font size=4>[Kitsune PCB Dimensions](https://github.com/christianlauex/cls-keyboard/blob/master/assets/cls_kitsune_pcb_dimensions.png)</font>
+* <font size=4>[Kitsune PCB Firmware](https://github.com/christianlauex/qmk-keyboard-kitsune)</font>
 
 ### Community
-* [Discord](https://discord.gg/7n4hk5pMTZ)
+* <font size=4>[Discord](https://discord.gg/7n4hk5pMTZ)</font>

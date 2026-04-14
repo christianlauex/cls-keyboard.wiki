@@ -1,7 +1,3 @@
-## About
-
-Guidelines and tips to designing for the CLS keyboard.
-
-## Custom Cases
+How to design for and around the CLS keyboard.
 
 TBD

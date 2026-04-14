@@ -1,6 +1,4 @@
-## About
-
-The sourcing and building process of the CLS keyboard.
+How to source and build the CLS keyboard.
 
 ___
 
@@ -20,6 +18,23 @@ For a complete CLS build, you will need these items:
 | Switches        | 45  |
 | Stabiliser      | 1   |
 | Keycap Set      | 1   |
+
+___
+
+## Official Kits
+
+|  | PCB | Barebones | No Switches | Complete | Prebuilt |
+| --- | --- | --- | --- | --- | --- |
+| Screws and Feet | ✅ | ✅ | ✅ | ✅ | ✅ |
+| PCB | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Plate | Files only | ✅ | ✅ | ✅ | ✅ |
+| Case | Files only | ✅ | ✅ | ✅ | ✅ |
+| Foam | Files only | ✅ | ✅ | ✅ | ✅ |
+| Keycaps |  |  | ✅ | ✅ | ✅ |
+| Stabilisers |  |  |  | ✅ | ✅ |
+| Switches |  |  |  | ✅ | ✅ |
+| Fully Assembled |  |  |  |  | ✅ |
+<!-- | **Price** | $39 | < $199 | < $199 | < $199 | < $199 | -->
 
 ___
 
@@ -52,9 +67,7 @@ If you prefer another PCB house (e.g., PCBWay), you may need to export the produ
 
 2. Open files in KiCAD
 
-3. Export production files in the format of your chosen PCB house
-
-4. Upload the files to the website of your chosen PCB house and follow their instructions.
+3. Export production files according to their instructions.
 
 ### D. DIY Component Sourcing and Soldering
 
@@ -81,15 +94,15 @@ ___
 
 2. Fit the model
 
-![](/images/guide_plate_256.png)
+![](assets/guide_plate_256.png)
 
 If you are using a printer with a smaller printable area, you can fit the model by rotating it 45 degrees.
 
-![](/images/guide_plate_235.png)
+![](assets/guide_plate_235.png)
 
 Ensure the flat side of the model is facing the build plate
 
-![](/images/guide_plate_flip.png)
+![](assets/guide_plate_flip.png)
 
 3. Configure slicer and 3D printer
 
@@ -108,7 +121,7 @@ You may use your own configuration. This is my tried and tested configuration fo
 
 > [!TIP]
 > If you rotated the model 45 degrees, also consider changing the `Sparse Infill Direction` and `Solid Infill Direction` to 0 degrees for best print finish.
-> ![](/images/guide_infill_direction.png)
+> ![](assets/guide_infill_direction.png)
 
 ### B. JLCPCB
 
@@ -139,11 +152,11 @@ ___
 
 2. Fit the model
 
-![](/images/guide_case_256.png)
+![](assets/guide_case_256.png)
 
 If you are using a printer with a smaller printable area, you can fit the model by rotating it 45 degrees.
 
-![](/images/guide_case_235.png)
+![](assets/guide_case_235.png)
 
 <!-- ### B. CNC Machining
 
@@ -226,7 +239,7 @@ Unfortunately, most regular keycap sets do not fit the CLS because of its unique
 > [!TIP]
 > Refer to [compatible keycap sets](/docs/keycaps.md) for a few options.
 
-![](/images/cls_multilayout.png)
+![](assets/cls_multilayout.png)
 
 ___
 
