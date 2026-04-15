@@ -6,7 +6,7 @@ ___
 
 ### Build and Assemble the Keyboard
 
-Refer to the [Build Guide](Build%20Guide.md) and [Assembly Guide](Assembly%20Guide.md).
+Refer to the [Build Guide](Build-Guide) and [Assembly Guide](Assembly-Guide).
 
 ### Connect the Keyboard
 

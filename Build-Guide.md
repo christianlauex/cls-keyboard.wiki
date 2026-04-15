@@ -248,4 +248,4 @@ ___
 
 ## Assembling the Keyboard
 
-Refer to the [Assembly Guide](/Assembly%20Guide.md)
+Refer to the [Assembly Guide](Assembly-Guide)

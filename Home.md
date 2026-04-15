@@ -4,19 +4,19 @@ The full documentation of the [CLS keyboard](https://github.com/christianlauex/c
 
 ## Guides
 
-* ### [User Guide](User%20Guide)
+* ### [User Guide](User-Guide)
     * How to use the CLS Keyboard
-* ### [Build Guide](User%20Guide)
+* ### [Build Guide](Build-Guide)
     * How to source and build the CLS keyboard
-* ### [Assembly Guide](Assembly%20Guide)
+* ### [Assembly Guide](Assembly-Guide)
     * How to assemble the CLS Keyboard
-* ### [Design Guide](Design%20Guide)
+* ### [Design Guide](Design-Guide)
     * How to design for and around the CLS keyboard
 
 ## Resources
 
-* **[Gallery](Gallery.md)**
-* **[Compatible Keycaps](Compatible%20Keycaps.md)**
+* **[Gallery](Gallery)**
+* **[Compatible Keycaps](Compatible-Keycaps)**
     * A non-exhaustive list of keycap sets compatible with the CLS keyboard
 * **[Kitsune PCB Dimensions](assets/cls_kitsune_pcb_dimensions.png)**
 * **[Kitsune PCB Firmware](https://github.com/christianlauex/qmk-keyboard-kitsune)**
@@ -26,4 +26,4 @@ The full documentation of the [CLS keyboard](https://github.com/christianlauex/c
 
 ## Others
 
-* **[Design Story](Design%20Story)**
+* **[Design Story](Design-Story)**
