@@ -47,15 +47,17 @@ ___
 ### A. Humanworks
 
 > [!TIP]
-> I will be doing an in-stock sale of Kitsune PCBs through [Humanworks](https://discord.gg/7n4hk5pMTZ). They'll be cheaper than sourcing them yourself and it'll be a direct way to support me!
+> I plan to do an in-stock sale of PCBs if there is enough demand. If you're interested, please join the **[Initial Interest Check](https://docs.google.com/forms/d/e/1FAIpQLScfUuUE9FMXJtd4Nlhdzi1KQsgv8SQF635Pv1UQFJ2GWwssOQ/viewform?usp=dialog)** and **[Discord Server](https://discord.gg/7n4hk5pMTZ)**
+>
+> They'll be cheaper than sourcing one yourself and it'll be a direct way to support me!
 
 ### B. JLCPCB
 
 The included production files are already optimised for JLCPCB's PCB and PCBA services.
 
-1. Download files from [official repository](https://github.com/christianlauex/cls-keyboard)
+&emsp;**1. Download files from [official repository](https://github.com/christianlauex/cls-keyboard)**
 
-2. Upload files to the JLCPCB website
+&emsp;**2. Upload files to the JLCPCB website**
 
 The files work with JLCPCB's default configurations so you can just follow the website's instructions. Although you may want to change the PCB color to "black".
 
@@ -63,11 +65,11 @@ The files work with JLCPCB's default configurations so you can just follow the w
 
 If you prefer another PCB house (e.g., PCBWay), you may need to export the production files in their format.
 
-1. Download files from [official repository](https://github.com/christianlauex/cls-keyboard)
+&emsp;**1. Download files from [official repository](https://github.com/christianlauex/cls-keyboard)**
 
-2. Open files in KiCAD
+&emsp;**2. Open files in KiCAD**
 
-3. Export production files according to their instructions.
+&emsp;**3. Export production files according to their instructions.**
 
 ### D. DIY Component Sourcing and Soldering
 
@@ -85,14 +87,14 @@ ___
 
 ### A. DIY 3D Printing
 
-> [!INFORMATION]
+> [!INFO]
 > Yout will need a 3D printer with a printable area of at least 235x235
 
-1. Open [`plate3dp.step`](/src/plate/plate_3dp.step) in your chosen slicer (e.g., OrcaSlicer)
+&emsp;**1. Open [`plate3dp.step`](/src/plate/plate_3dp.step) in your chosen slicer (e.g., OrcaSlicer)**
 
 `plate3dp.step` has material added to fill the space between the Plate and PCB for extra rigidity.
 
-2. Fit the model
+&emsp;**2. Fit the model**
 
 ![](assets/guide_plate_256.png)
 
@@ -104,7 +106,7 @@ Ensure the flat side of the model is facing the build plate
 
 ![](assets/guide_plate_flip.png)
 
-3. Configure slicer and 3D printer
+&emsp;**3. Configure slicer and 3D printer**
 
 You may use your own configuration. This is my tried and tested configuration for reference.
 
@@ -121,6 +123,7 @@ You may use your own configuration. This is my tried and tested configuration fo
 
 > [!TIP]
 > If you rotated the model 45 degrees, also consider changing the `Sparse Infill Direction` and `Solid Infill Direction` to 0 degrees for best print finish.
+>
 > ![](assets/guide_infill_direction.png)
 
 ### B. JLCPCB
@@ -145,12 +148,12 @@ ___
 
 ### A. DIY 3D Printing
 
-> [!INFORMATION]
-> Yout will need a 3D printer with a printable area of at least 235x235
+> [!INFO]
+> You will need a 3D printer with a printable area of at least 235x235
 
-1. Open [`case.step`](/src/case/standard/case.step) in your chosen slicer (e.g., OrcaSlicer)
+&emsp;**1. Open [`case.step`](/src/case/standard/case.step) in your chosen slicer (e.g., OrcaSlicer)**
 
-2. Fit the model
+&emsp;**2. Fit the model**
 
 ![](assets/guide_case_256.png)
 
@@ -165,7 +168,7 @@ If you are using a printer with a smaller printable area, you can fit the model 
 
 -->
 
-3. Configure slicer and 3D printer
+&emsp;**3. Configure slicer and 3D printer**
 
 Refer to the [configuration used for the plate](#a-diy-3d-printing)
 
@@ -222,7 +225,7 @@ ___
 Most, if not all, regular PCB-mount stabiliser (not plate-mount).
 
 > [!WARNING]
-> The Kitsune PCB that the CLS uses is 1.6mm in thickness by default. Ensure your stabiliser isn't 
+> The Kitsune PCB that the CLS uses has a default thickness of 1.6mm. Ensure your chosen stabiliser isn't made for 1.2mm thick PCBs.
 
 ___
 
@@ -232,14 +235,14 @@ ___
 | ----------------------- | --- |
 | Keycap Set              | 1   |
 
-You will need keys that fit at least the default or alternative layouts of the CLS.
+You'll need keys that fit at least the default or alternative layouts of the CLS.
 
-Unfortunately, most regular keycap sets do not fit the CLS because of its unique layout.
-
-> [!TIP]
-> Refer to [compatible keycap sets](/docs/keycaps.md) for a few options.
+Keycap sets with 40% extension kits often fit an alternative CLS layout.
 
 ![](assets/cls_multilayout.png)
+
+> [!TIP]
+> Refer to [compatible keycap sets](Compatible%20Keycaps.md) for a few options.
 
 ___
 
