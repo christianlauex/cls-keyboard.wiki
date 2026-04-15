@@ -240,7 +240,7 @@ Puts the board into a state that accepts flashing of new firmware. In this mode,
 
 &emsp;**5. Release push button**
 
->[!INFO]
+>[!NOTE]
 > **A.** and **B.** may not work if you have changed the keymap or flashed custom firmware. **C.** will always work.
 
 ### Custom Firmware

@@ -4,7 +4,7 @@ ___
 
 ## BOM
 
-For a complete CLS build, you will need these items:
+For a complete build, you will need these items:
 
 | Item            | Qty |
 | --------------- | --- |
@@ -87,7 +87,7 @@ ___
 
 ### A. DIY 3D Printing
 
-> [!INFO]
+> [!NOTE]
 > Yout will need a 3D printer with a printable area of at least 235x235
 
 &emsp;**1. Open [`plate3dp.step`](/src/plate/plate_3dp.step) in your chosen slicer (e.g., OrcaSlicer)**
@@ -148,7 +148,7 @@ ___
 
 ### A. DIY 3D Printing
 
-> [!INFO]
+> [!NOTE]
 > You will need a 3D printer with a printable area of at least 235x235
 
 &emsp;**1. Open [`case.step`](/src/case/standard/case.step) in your chosen slicer (e.g., OrcaSlicer)**
