@@ -1,4 +1,4 @@
-How to source and build the CLS keyboard.
+How to source and build the CLKB.
 
 ___
 
@@ -61,15 +61,15 @@ ___
 ### A. Humanworks
 
 > [!TIP]
-> I plan to do an in-stock sale of PCBs if there is enough demand. If you're interested, please join the **[Initial Interest Check](https://docs.google.com/forms/d/e/1FAIpQLScfUuUE9FMXJtd4Nlhdzi1KQsgv8SQF635Pv1UQFJ2GWwssOQ/viewform?usp=dialog)** and **[Discord Server](https://discord.gg/7n4hk5pMTZ)**
+> I intend to do an in-stock sale of the PCB if there's enough demand. If you're interested, please join the **[Initial Interest Check](https://docs.google.com/forms/d/e/1FAIpQLScfUuUE9FMXJtd4Nlhdzi1KQsgv8SQF635Pv1UQFJ2GWwssOQ/viewform?usp=dialog)** and **[Discord Server](https://discord.gg/7n4hk5pMTZ)**
 >
-> They'll be cheaper than sourcing one yourself and it'll be a direct way to support me!
+> It'll be cheaper than sourcing one yourself and a direct way to support me!
 
 ### B. JLCPCB
 
 The included production files are already optimised for JLCPCB's PCB and PCBA services.
 
-&emsp;**1. Download files from [official repository](https://github.com/christianlauex/cls-keyboard)**
+&emsp;**1. Download files from [official repository](https://github.com/christianlauex/clkb-keyboard)**
 
 &emsp;**2. Upload files to the JLCPCB website**
 
@@ -79,7 +79,7 @@ The files work with JLCPCB's default configurations so you can just follow the w
 
 If you prefer another PCB house (e.g., PCBWay), you may need to export the production files in their format.
 
-&emsp;**1. Download files from [official repository](https://github.com/christianlauex/cls-keyboard)**
+&emsp;**1. Download files from [official repository](https://github.com/christianlauex/clkb-keyboard)**
 
 &emsp;**2. Open files in KiCAD**
 
@@ -226,7 +226,7 @@ ___
 > [!TIP]
 > You may only need 43 if using a smaller alternative layout.
 
-Most mechanical keyboard switches will work with the CLS.
+Most mechanical keyboard switches will work with the CLKB.
 
 ___
 
@@ -239,7 +239,7 @@ ___
 Most, if not all, regular PCB-mount stabiliser (not plate-mount).
 
 > [!WARNING]
-> The Kitsune PCB that the CLS uses has a default thickness of 1.6mm. Ensure your chosen stabiliser isn't made for 1.2mm thick PCBs.
+> The Kitsune PCB that the CLKB uses has a default thickness of 1.6mm. Ensure your chosen stabiliser isn't made for 1.2mm thick PCBs.
 
 ___
 
@@ -249,11 +249,11 @@ ___
 | ----------------------- | --- |
 | Keycap Set              | 1   |
 
-You'll need keys that fit at least the default or alternative layouts of the CLS.
+You'll need keys that fit at least the default or alternative layouts of the CLKB.
 
-Keycap sets with 40% extension kits often fit an alternative CLS layout.
+Keycap sets with 40% extension kits often fit an alternative CLKB layout.
 
-![](assets/cls_multilayout.png)
+![](assets/clkb_multilayout.png)
 
 > [!TIP]
 > Refer to [compatible keycap sets](Compatible%20Keycaps.md) for a few options.

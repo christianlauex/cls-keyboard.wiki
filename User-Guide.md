@@ -1,15 +1,15 @@
-How to use the CLS Keyboard.
+How to use the CLKB.
 
 ___
 
 ## Table of Contents
 
-* **[Setting Up the CLS Keyboard](#setting-up-the-cls-keyboard)**
+* **[Setting Up the CLKB](#setting-up-the-clkb)**
     * [Build and Assemble the Keyboard](#build-and-assemble-the-keyboard)
 	* [Connect the Keyboard](#connect-the-keyboard)
 	* [Choose OS Mode](#choose-os-mode)
 	* [Setup VIA for Key Remapping](#setup-via-for-key-remapping)
-* **[Using the CLS Keyboard](#using-the-cls-keyboard)**
+* **[Using the CLKB](#using-the-clkb)**
 	* [Typing](#typing)
 	* [Layers and Keymap](#layers-and-keymap)
 	* [Media, Volume and Brightness Controls](#media-volume-and-brightness-controls)
@@ -17,7 +17,7 @@ ___
 	* [Windows and macOS Modes](#windows-and-macos-modes)
 	* [LED Indicator](#led-indicator)
 	* [Key Remapping](#key-remapping)
-* **[Using the CLS Keyboard (Advanced)](#using-the-cls-keyboard-advanced)**
+* **[Using the CLKB (Advanced)](#using-the-clkb-advanced)**
 	* [Erase Memory](#erase-memory)
 	* [Factory Reset](#factory-reset)
 	* [Flash Firmware](#flash-firmware)
@@ -26,7 +26,7 @@ ___
 
 ___
 
-## Setting Up the CLS Keyboard
+## Setting Up the CLKB
 
 ### Build and Assemble the Keyboard
 
@@ -38,7 +38,7 @@ Use a suitable cable to connect the keyboard USB C port and your device.
 
 ### Choose OS Mode
 
-By default, the CLS keyboard operates in Windows mode. If you are connected to a Windows device, the keyboard will work as expected. But if you are using macOS, you may want to [change to macOS mode](#windows-and-macos-modes).
+By default, the CLKB operates in Windows mode. If you are connected to a Windows device, the keyboard will work as expected. But if you are using macOS, you may want to [change to macOS mode](#windows-and-macos-modes).
 
 ### Setup VIA for Key Remapping
 
@@ -46,15 +46,15 @@ If you intend to remap keys or create custom macros, you will need to [setup VIA
 
 ___
 
-## Using the CLS Keyboard
+## Using the CLKB
 
 ### Typing
 
 ![layout](assets/touchtype.png)
 
-The CLS is designed around the concept of [touch-typing](https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/typing). The main keys of the keyboard can be grouped into 8 columns for 8 of your fingers. Each finger should only type the keys in its column.
+The CLKB is designed around the concept of [touch-typing](https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/typing). The main keys of the keyboard can be grouped into 8 columns for 8 of your fingers. Each finger should only type the keys in its column.
 
-Learning to touch-type like this will help you master the CLS keyboard and type faster in general.
+Learning to touch-type like this will help you master the CLKB and type faster in general.
 
 ### Layers and Keymap
 
@@ -105,7 +105,7 @@ Change OS modes to use the native OS modifiers on the keyboard.
 
 ### LED Indicator
 
-The CLS keyboard has a LED indicator under the spacebar to display the connected device and keyboard statuses.
+The CLKB has a LED indicator under the spacebar to display the connected device and keyboard statuses.
 
 **Caps Lock Indication**
 
@@ -173,7 +173,7 @@ Download `via.json` from the [Kitsune PCB Firmware Repository](https://github.co
 
 ___
 
-## Using the CLS Keyboard (Advanced)
+## Using the CLKB (Advanced)
 
 ### Erase Memory
 

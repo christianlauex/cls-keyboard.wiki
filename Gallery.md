@@ -16,4 +16,4 @@
 
 <img src="assets/gallery_alt.jpg">
 <br><br>
-<img src="assets/cls_keyboard_v0.2.jpg">
+<img src="assets/clkb_keyboard_v0.2.jpg">

@@ -1,4 +1,4 @@
-How to assemble the CLS Keyboard.
+How to assemble the CLKB.
 
 ___
 

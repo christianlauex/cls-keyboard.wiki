@@ -1,4 +1,4 @@
-How to design for and around the CLS keyboard.
+How to design for and around the CLKB.
 
 ___
 

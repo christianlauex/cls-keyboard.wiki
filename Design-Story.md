@@ -18,7 +18,7 @@ So I set out to find a solution. The HHKB and JD40 keyboards caught my eye. I wa
 
     Still feel familiar to type on, so I'd be able to use regular keyboards without much change.
 
-Over the past year, I've quietly worked on this personal project. After carefully designing, sourcing and assembling various prototypes, I am proud to say that the CLS is my solution, and more! And now I hope to share it with you!
+Over the past year, I've quietly worked on this personal project. After carefully designing, sourcing and assembling various prototypes, I am proud to say that the CLKB is my solution, and more! And now I hope to share it with you!
 
 <table>
     <thead>
@@ -31,9 +31,9 @@ Over the past year, I've quietly worked on this personal project. After carefull
     <tbody>
         <tr>
             <td>03 Feb 2025</td>
-            <td>CLS Layout</td>
+            <td>CLKB Layout</td>
             <td>
-                <img src=assets/cls_layout.png width=200>
+                <img src=assets/clkb_layout.png width=200>
             </td>
         </tr>
         <tr>
@@ -47,7 +47,7 @@ Over the past year, I've quietly worked on this personal project. After carefull
             <td>18 Mar 2025</td>
             <td>Kitsune PCB v0.1</td>
             <td>
-                <img src=assets/cls_kitsune_pcb_v0.1.jpg width=200>
+                <img src=assets/clkb_kitsune_pcb_v0.1.jpg width=200>
             </td>
         </tr>
         <tr>
@@ -66,23 +66,23 @@ Over the past year, I've quietly worked on this personal project. After carefull
         </tr>
         <tr>
             <td>13 Apr 2025</td>
-            <td>CLS Prototype 1</td>
+            <td>CLKB Prototype 1</td>
             <td>
-                <img src=assets/cls_keyboard_v0.1.jpg width=200>
+                <img src=assets/clkb_keyboard_v0.1.jpg width=200>
             </td>
         </tr>
         <tr>
             <td>15 Jun 2025</td>
-            <td>CLS Multi-layout</td>
+            <td>CLKB Multi-layout</td>
             <td>
-                <img src=assets/cls_multilayout.png width=200>
+                <img src=assets/clkb_multilayout.png width=200>
             </td>
         </tr>
         <tr>
             <td>22 Aug 2025</td>
             <td>Kitsune PCB v0.2</td>
             <td>
-                <img src=assets/cls_kitsune_pcb_v0.2.jpg width=200>
+                <img src=assets/clkb_kitsune_pcb_v0.2.jpg width=200>
             </td>
         </tr>
         <tr>
@@ -94,9 +94,9 @@ Over the past year, I've quietly worked on this personal project. After carefull
         </tr>
         <tr>
             <td>22 Aug 2025</td>
-            <td>CLS Prototype 2</td>
+            <td>CLKB Prototype 2</td>
             <td>
-                <img src=assets/cls_keyboard_v0.2.jpg width=200>
+                <img src=assets/clkb_keyboard_v0.2.jpg width=200>
             </td>
         </tr>
         <tr>
@@ -110,12 +110,12 @@ Over the past year, I've quietly worked on this personal project. After carefull
             <td>14 Mar 2026</td>
             <td>Slate Case</td>
             <td>
-                <img src=assets/cls_case_v0.3.jpg width=200>
+                <img src=assets/clkb_case_v0.3.jpg width=200>
             </td>
         </tr>
         <tr>
             <td>14 Mar 2026</td>
-            <td>CLS Prototype 3</td>
+            <td>CLKB Prototype 3</td>
             <td>
                 <!-- <img src=assets/.jpg width=200> -->
             </td>
@@ -124,12 +124,12 @@ Over the past year, I've quietly worked on this personal project. After carefull
             <td>01 Apr 2026</td>
             <td>Kitsune PCB v1.0</td>
             <td>
-                <img src=assets/cls_kitsune_pcb_v1.0.jpg width=200>
+                <img src=assets/clkb_kitsune_pcb_v1.0.jpg width=200>
             </td>
         </tr>
         <tr>
             <td>TBD</td>
-            <td>CLS v1.0</td>
+            <td>CLKB v1.0</td>
             <td>
                 <!-- <img src=assets/.jpg width=200> -->
             </td>

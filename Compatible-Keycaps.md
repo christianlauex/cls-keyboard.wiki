@@ -1,4 +1,4 @@
-A non-exhaustive list of keycap sets compatible with at least the default or alternative CLS layouts.
+A non-exhaustive list of keycap sets compatible with at least the default or alternative CLKB layouts.
 
 <table>
     <thead>
