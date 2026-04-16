@@ -2,6 +2,20 @@ How to source and build the CLS keyboard.
 
 ___
 
+## Table of Contents
+
+* **[BOM](#bom)**
+* **[Official Kits)](#official-kits)**
+* **[Sourcing the PCB](#sourcing-the-pcb)**
+* **[Sourcing the Plate](#sourcing-the-plate)**
+* **[Sourcing Loose Parts)](#sourcing-loose-parts)**
+* **[Sourcing Dampening Material](#sourcing-dampening-material)**
+* **[Sourcing Switches](#sourcing-switches)**
+* **[Sourcing Keycaps](#sourcing-keycaps)**
+* **[Assembling the Keyboard](#assembling-the-keyboard)**
+
+___
+
 ## BOM
 
 For a complete build, you will need these items:

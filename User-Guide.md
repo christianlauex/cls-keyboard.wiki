@@ -2,6 +2,30 @@ How to use the CLS Keyboard.
 
 ___
 
+## Table of Contents
+
+* **[Setting Up the CLS Keyboard](#setting-up-the-cls-keyboard)**
+    * [Build and Assemble the Keyboard](#build-and-assemble-the-keyboard)
+	* [Connect the Keyboard](#connect-the-keyboard)
+	* [Choose OS Mode](#choose-os-mode)
+	* [Setup VIA for Key Remapping](#setup-via-for-key-remapping)
+* **[Using the CLS Keyboard](#using-the-cls-keyboard)**
+	* [Typing](#typing)
+	* [Layers and Keymap](#layers-and-keymap)
+	* [Media, Volume and Brightness Controls](#media-volume-and-brightness-controls)
+	* [Mouse Controls](#mouse-controls)
+	* [Windows and macOS Modes](#windows-and-macos-modes)
+	* [LED Indicator](#led-indicator)
+	* [Key Remapping](#key-remapping)
+* **[Using the CLS Keyboard (Advanced)](#using-the-cls-keyboard-advanced)**
+	* [Erase Memory](#erase-memory)
+	* [Factory Reset](#factory-reset)
+	* [Flash Firmware](#flash-firmware)
+	* [Bootloader Mode](#bootloader-mode)
+	* [Custom Firmware](#custom-firmware)
+
+___
+
 ## Setting Up the CLS Keyboard
 
 ### Build and Assemble the Keyboard
@@ -24,7 +48,7 @@ ___
 
 ## Using the CLS Keyboard
 
-### Layout
+### Typing
 
 ![layout](assets/touchtype.png)
 
@@ -32,7 +56,7 @@ The CLS is designed around the concept of [touch-typing](https://www.uow.edu.au/
 
 Learning to touch-type like this will help you master the CLS keyboard and type faster in general.
 
-### Layers and Default Keymap
+### Layers and Keymap
 
 The keymap contains the layers and function of each key. The functions change depending on the current layer activated.
 
